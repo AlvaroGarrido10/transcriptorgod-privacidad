@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — TranscriptorGod</title>
+<style>
+ body{font-family:"Segoe UI",Arial,sans-serif;max-width:44rem;margin:0 auto;padding:3rem 1.2rem;
+      color:#241d21;line-height:1.65}
+ h1{color:#5d2a42;font-size:1.8rem}h2{color:#5d2a42;font-size:1.05rem;margin-top:1.8rem}
+ code{background:#f4e9ee;padding:.1rem .35rem;border-radius:5px;font-size:.9em}
+ .clave{background:#f4e9ee;border-radius:10px;padding:.9rem 1.1rem;font-weight:600}
+ table{border-collapse:collapse;width:100%;font-size:.95rem}
+ th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #e6dce1;vertical-align:top}
+ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #e6dce1;color:#7b6b73;font-size:.9rem}
+</style></head><body>
+<h1>Política de privacidad — TranscriptorGod</h1>
+<p><em>Última actualización: 14 de julio de 2026</em></p>
+<p>TranscriptorGod es una extensión de Chrome que graba reuniones y las transcribe y analiza usando servicios de IA con las claves API del propio usuario.</p>
+<p class="clave">La extensión no tiene servidores propios. El desarrollador no recibe, almacena ni puede acceder a tus audios, transcripciones, análisis ni claves.</p>
+<h2>Qué datos se tratan y dónde</h2>
+<ul>
+<li><b>Audio de la reunión</b> (pestaña y/o micrófono): se graba localmente en tu navegador. Al parar la grabación se envía directamente desde tu navegador a la API de Google Gemini, usando tu propia clave API, con el único fin de generar la transcripción.</li>
+<li><b>Transcripciones y análisis</b>: se guardan localmente (historial de la extensión) y en tu carpeta de Descargas. Si pulsas «Analizar», el texto se envía al proveedor de IA que elijas — Google Gemini, OpenAI o Anthropic — siempre con tu clave.</li>
+<li><b>Claves API</b>: se guardan en el almacenamiento de tu navegador (<code>chrome.storage</code>). Nunca se envían al desarrollador.</li>
+</ul>
+<h2>Qué datos no se tratan</h2>
+<ul>
+<li>No hay cuentas de usuario, telemetría, analítica ni cookies.</li>
+<li>Ningún dato pasa por sistemas del desarrollador.</li>
+</ul>
+<h2>Terceros</h2>
+<p>El uso de las APIs de Google Gemini, OpenAI y Anthropic queda sujeto a las políticas de privacidad de esos proveedores. El usuario elige qué proveedor usar y con qué clave.</p>
+<h2>Permisos de la extensión</h2>
+<table>
+<tr><th>Permiso</th><th>Para qué se usa</th></tr>
+<tr><td><code>tabCapture</code></td><td>Capturar el audio de la pestaña de la reunión (Meet, Teams web…), solo cuando el usuario inicia una grabación.</td></tr>
+<tr><td>Micrófono</td><td>Grabar la voz del usuario o reuniones presenciales, solo cuando inicia una grabación.</td></tr>
+<tr><td><code>downloads</code></td><td>Guardar la transcripción (.md) y el audio en la carpeta de Descargas del usuario.</td></tr>
+<tr><td><code>storage</code></td><td>Guardar la configuración y el historial localmente.</td></tr>
+<tr><td><code>offscreen</code></td><td>Mantener la grabación en segundo plano mientras dura la reunión.</td></tr>
+</table>
+<h2>Contacto</h2>
+<p>Para cualquier consulta sobre esta política: <a href="mailto:alvaro.garrido@ditaytech.com">alvaro.garrido@ditaytech.com</a></p>
+<footer>TranscriptorGod · Extensión de Chrome</footer>
+</body></html>
